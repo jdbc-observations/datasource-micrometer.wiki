@@ -17,4 +17,4 @@
 
 ## Release notes
 
-- v1.1
+- [v1.1](https://github.com/jdbc-observations/datasource-micrometer/wiki/v1.1-Release-Notes)
