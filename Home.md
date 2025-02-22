@@ -1,0 +1,20 @@
+## Documentation
+
+- Current release
+    - [Reference Doc.][reference-current]
+    - [API Doc.][javadoc-current]
+- Snapshot
+    - [Reference Doc.][reference-snapshot]
+    - [API Doc.][javadoc-snapshot]
+
+[reference-current]: https://jdbc-observations.github.io/datasource-micrometer/docs/current/docs/html
+[reference-snapshot]: https://jdbc-observations.github.io/datasource-micrometer/docs/current-snapshot/docs/html
+[javadoc-current]: https://jdbc-observations.github.io/datasource-micrometer/docs/current/api/
+[javadoc-snapshot]: https://jdbc-observations.github.io/datasource-micrometer/docs/current-snapshot/api/
+[changelog-current]: https://jdbc-observations.github.io/datasource-micrometer/docs/current/CHANGELOG.txt
+[changelog-snapshot]: https://jdbc-observations.github.io/datasource-micrometer/docs/current-snapshot/CHANGELOG.txt
+
+
+## Release notes
+
+- v1.1
